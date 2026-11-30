@@ -1,4 +1,5 @@
 # LiveSubtitles — бесплатные субтитры с переводом
+<img width="1280" height="640" alt="GitHub-cover" src="https://github.com/user-attachments/assets/193cc71c-85f3-405a-b9fd-07b8335063b1" />
 
 **Chrome для Windows + Android · Бесплатная локальная обработка · MIT**
 
