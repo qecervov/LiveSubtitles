@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveSubtitles — подготовка субтитров</title>
+  <link rel="stylesheet" href="player.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Подготовить субтитры заранее</h1>
+    <p>Выберите MP4 или WebM. Просмотр станет доступен после обработки всего ролика.</p>
+    <form id="form">
+      <fieldset id="source">
+        <legend>Источник видео</legend>
+        <label for="file">Файл на ПК</label>
+        <input id="file" type="file" accept="video/mp4,video/webm,.mp4,.webm">
+        <label for="url">Или прямая HTTPS-ссылка на видео</label>
+        <input id="url" type="url" placeholder="https://example.com/video.mp4" autocomplete="off" spellcheck="false">
+      </fieldset>
+      <div class="actions">
+        <button id="start" disabled>Подготовить субтитры</button>
+        <button id="cancel" type="button" hidden>Отменить</button>
+      </div>
+    </form>
+    <p id="status" role="status">Языки и код подключения берутся из меню расширения.</p>
+    <progress id="progress" max="100" hidden aria-label="Подготовка субтитров"></progress>
+    <video id="video" controls playsinline preload="metadata" hidden aria-label="Видеоплеер"></video>
+  </main>
+</body>
+</html>

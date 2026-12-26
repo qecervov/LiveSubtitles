@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveSubtitles — подключение Windows</title>
+  <link rel="stylesheet" href="player.css">
+  <script src="connect.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Подключение к LiveSubtitles для Windows</h1>
+    <p id="status" role="status">Отправляю запрос…</p>
+    <button id="titles" hidden>Показывать названия вкладок в Windows</button>
+    <button id="retry" hidden>Повторить</button>
+    <details>
+      <summary>Отдельный сервер START.cmd</summary>
+      <p>Только для запуска без приложения Windows. Английская речь → русские субтитры.</p>
+      <label>Код подключения <input id="token" type="password" autocomplete="off"></label>
+      <button id="save">Подключить сервер</button>
+      <a href="player.html">Открыть файл в плеере</a>
+      <p role="status" id="manualStatus"></p>
+    </details>
+  </main>
+</body>
+</html>

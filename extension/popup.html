@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>LiveSubtitles 1.0</title>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main id="home">
+    <header>
+      <svg class="brand" viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" stroke="none" d="M7 3h18q6 0 6 6v13q0 6-6 6H13l-6 4v-4q-6 0-6-6V9q0-6 6-6Z"/>
+        <path stroke="#21190c" stroke-width="2.5" d="M8 14v3m4-6v9m4-12v15m4-12v9m4-6v3"/>
+      </svg>
+      <h1>LiveSubtitles 1.0</h1>
+      <button id="desktop" title="Подключение к LiveSubtitles для Windows" aria-label="Управление подключением">
+        <span>Проверка…</span>
+      </button>
+    </header>
+    <section aria-live="polite">
+      <h2 id="mode">Перевод вкладки</h2>
+      <div id="state" role="status">Проверяю подключение…</div>
+    </section>
+    <button id="pair" class="action" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg>
+      Подключить ПК
+    </button>
+    <button id="start" class="action" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1.6 1 0 2L8 21q-2 1-2-1Z"/></svg>
+      Начать перевод
+    </button>
+    <button id="stop" class="action" disabled hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect fill="currentColor" x="5" y="5" width="14" height="14" rx="2"/></svg>
+      Остановить перевод
+    </button>
+    <details>
+      <summary>О проекте · <span id="about-version"></span></summary>
+      <p>Языки, точность и вид субтитров выбираются в LiveSubtitles для Windows. Изменения вступают в силу при следующем запуске перевода.</p>
+      <p>Звук обрабатывается на компьютере. Расширение хранит код подключения локально.</p>
+      <div class="project-links">
+        <a href="https://t.me/qecervov" target="_blank" rel="noopener noreferrer">Telegram автора ↗</a>
+        <a href="https://github.com/qecervov" target="_blank" rel="noopener noreferrer">GitHub автора ↗</a>
+      </div>
+    </details>
+  </main>
+</body>
+</html>
